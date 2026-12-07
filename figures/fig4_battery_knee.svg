@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 275" width="720" height="275">
+<rect width="720" height="275" fill="#ffffff"/>
+<text x="360.0" y="19" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. 4. ISS LEO Spacecraft-to-Grid Digital Twin State-of-Health (SoH) Trajectories Across Chemistries</text>
+<line x1="64.0" y1="42" x2="64.0" y2="222" stroke="#f1f5f9"/><text x="64.0" y="237" text-anchor="middle" font-size="10" fill="#475569">Yr 0</text><line x1="219.5" y1="42" x2="219.5" y2="222" stroke="#f1f5f9"/><text x="219.5" y="237" text-anchor="middle" font-size="10" fill="#475569">Yr 5</text><line x1="375.0" y1="42" x2="375.0" y2="222" stroke="#f1f5f9"/><text x="375.0" y="237" text-anchor="middle" font-size="10" fill="#475569">Yr 10</text><line x1="530.5" y1="42" x2="530.5" y2="222" stroke="#f1f5f9"/><text x="530.5" y="237" text-anchor="middle" font-size="10" fill="#475569">Yr 15</text><line x1="686.0" y1="42" x2="686.0" y2="222" stroke="#f1f5f9"/><text x="686.0" y="237" text-anchor="middle" font-size="10" fill="#475569">Yr 20</text><line x1="64" y1="210.0" x2="686" y2="210.0" stroke="#f1f5f9"/><text x="56" y="213.0" text-anchor="end" font-size="9.5" fill="#475569">30%</text><line x1="64" y1="162.0" x2="686" y2="162.0" stroke="#f1f5f9"/><text x="56" y="165.0" text-anchor="end" font-size="9.5" fill="#475569">50%</text><line x1="64" y1="114.0" x2="686" y2="114.0" stroke="#f1f5f9"/><text x="56" y="117.0" text-anchor="end" font-size="9.5" fill="#475569">70%</text><line x1="64" y1="90.0" x2="686" y2="90.0" stroke="#f1f5f9"/><text x="56" y="93.0" text-anchor="end" font-size="9.5" fill="#475569">80%</text><line x1="64" y1="66.0" x2="686" y2="66.0" stroke="#f1f5f9"/><text x="56" y="69.0" text-anchor="end" font-size="9.5" fill="#475569">90%</text><line x1="64" y1="42.0" x2="686" y2="42.0" stroke="#f1f5f9"/><text x="56" y="45.0" text-anchor="end" font-size="9.5" fill="#475569">100%</text>
+<line x1="64" y1="222" x2="686" y2="222" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="64" y1="42" x2="64" y2="222" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="64" y1="90.0" x2="686" y2="90.0" stroke="#ca6702" stroke-dasharray="6,3" stroke-width="1.5"/>
+<text x="72" y="85.0" font-size="9" font-weight="bold" fill="#ca6702">80% Stationary Grid End-of-Life (EOL)</text>
+<polyline points="64.0,42.0 95.1,46.1 126.2,50.2 157.3,54.3 188.4,58.4 219.5,62.5 250.6,66.6 281.7,70.8 312.8,74.9 343.9,79.0 375.0,83.1 406.1,87.2 437.2,91.3 468.3,95.4 499.4,99.5 530.5,103.6 561.6,107.7 592.7,111.8 623.8,115.9 654.9,120.0 686.0,124.1" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5,3"/>
+<polyline points="64.0,42.0 95.1,47.2 126.2,50.5 157.3,53.5 188.4,56.3 219.5,59.0 250.6,61.7 281.7,64.3 312.8,66.9 343.9,69.4 375.0,71.9 406.1,74.4 437.2,76.8 468.3,79.2 499.4,81.6 530.5,84.0 561.6,86.4 592.7,88.8 623.8,91.2 654.9,94.7 686.0,99.1"  fill="none" stroke="#0a9396" stroke-width="2.3"/>
+<polyline points="64.0,42.0 95.1,48.3 126.2,52.4 157.3,56.0 188.4,59.4 219.5,62.8 250.6,66.0 281.7,69.2 312.8,72.3 343.9,75.4 375.0,78.4 406.1,81.4 437.2,84.4 468.3,87.4 499.4,90.3 530.5,93.5 561.6,97.9 592.7,103.5 623.8,110.1 654.9,117.8 686.0,126.4" fill="none" stroke="#1d3557" stroke-width="2.5"/>
+<polyline points="64.0,42.0 95.1,51.6 126.2,57.7 157.3,63.2 188.4,68.4 219.5,73.4 250.6,78.3 281.7,83.1 312.8,87.8 343.9,92.5 375.0,97.4 406.1,104.0 437.2,112.4 468.3,122.4 499.4,134.0 530.5,147.0 561.6,161.4 592.7,177.2 623.8,194.4 654.9,210.0 686.0,210.0" fill="none" stroke="#c1121f" stroke-width="2.5"/>
+<circle cx="375.0" cy="97.4" r="4.5" fill="#c1121f" stroke="#fff" stroke-width="1.2"/>
+<text x="369.0" y="113.4" text-anchor="end" font-size="8.8" font-weight="bold" fill="#c1121f">NMC Knee (Yr 10)</text>
+<circle cx="530.5" cy="93.5" r="4.5" fill="#1d3557" stroke="#fff" stroke-width="1.2"/>
+<text x="524.5" y="108.5" text-anchor="end" font-size="8.8" font-weight="bold" fill="#1d3557">LFP Knee (Yr 15)</text>
+<rect x="78" y="142" width="224" height="72" fill="#ffffff" stroke="#cbd5e1" rx="4"/>
+<line x1="88" y1="156" x2="110" y2="156" stroke="#0a9396" stroke-width="2.3"/>
+<text x="116" y="159" font-size="9" fill="#0f172a">H₂-RFC Hybrid Twin (Yr20: 76.22%)</text>
+<line x1="88" y1="171" x2="110" y2="171" stroke="#1d3557" stroke-width="2.5"/>
+<text x="116" y="174" font-size="9" fill="#0f172a">LFP BESS Twin (Yr20: 64.83%)</text>
+<line x1="88" y1="186" x2="110" y2="186" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4,2"/>
+<text x="116" y="189" font-size="9" fill="#475569">Naive Linear NMC (Yr20: 65.78%)</text>
+<line x1="88" y1="201" x2="110" y2="201" stroke="#c1121f" stroke-width="2.5"/>
+<text x="116" y="204" font-size="9" fill="#c1121f">NMC BESS Twin (Yr20: 30.00%)</text>
+<text x="375.0" y="267" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#0f172a">Deployment Horizon (Years, 1.4 cycles/day, 80% DoD, 28°C)</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 275" width="720" height="275">
+<rect width="720" height="275" fill="#ffffff"/>
+<text x="360.0" y="19" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. 2. Acoustic Levitation Stability Window (a) and Carbamazepine USP Type II Dissolution Profile (b)</text>
+<!-- Panel A -->
+<rect x="190.0" y="44" width="81.6" height="178" fill="#e0f2fe" opacity="0.65"/>
+<line x1="54.0" y1="44" x2="54.0" y2="222" stroke="#f1f5f9"/><text x="54.0" y="236" text-anchor="middle" font-size="9.5" fill="#475569">148</text><line x1="108.4" y1="44" x2="108.4" y2="222" stroke="#f1f5f9"/><text x="108.4" y="236" text-anchor="middle" font-size="9.5" fill="#475569">152</text><line x1="162.8" y1="44" x2="162.8" y2="222" stroke="#f1f5f9"/><text x="162.8" y="236" text-anchor="middle" font-size="9.5" fill="#475569">156</text><line x1="217.2" y1="44" x2="217.2" y2="222" stroke="#f1f5f9"/><text x="217.2" y="236" text-anchor="middle" font-size="9.5" fill="#475569">160</text><line x1="271.6" y1="44" x2="271.6" y2="222" stroke="#f1f5f9"/><text x="271.6" y="236" text-anchor="middle" font-size="9.5" fill="#475569">164</text><line x1="326.0" y1="44" x2="326.0" y2="222" stroke="#f1f5f9"/><text x="326.0" y="236" text-anchor="middle" font-size="9.5" fill="#475569">168</text><line x1="54" y1="204.2" x2="326" y2="204.2" stroke="#f1f5f9"/><text x="48" y="207.2" text-anchor="end" font-size="9.5" fill="#1d3557">75%</text><line x1="54" y1="150.8" x2="326" y2="150.8" stroke="#f1f5f9"/><text x="48" y="153.8" text-anchor="end" font-size="9.5" fill="#1d3557">78%</text><line x1="54" y1="97.4" x2="326" y2="97.4" stroke="#f1f5f9"/><text x="48" y="100.4" text-anchor="end" font-size="9.5" fill="#1d3557">81%</text><line x1="54" y1="44.0" x2="326" y2="44.0" stroke="#f1f5f9"/><text x="48" y="47.0" text-anchor="end" font-size="9.5" fill="#1d3557">84%</text>
+<line x1="54" y1="222" x2="326" y2="222" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="54" y1="44" x2="54" y2="222" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="326" y1="44" x2="326" y2="222" stroke="#c1121f" stroke-width="0.9" stroke-opacity="0.55"/>
+<text x="330" y="52" font-size="8.2" fill="#c1121f">13x</text>
+<text x="330" y="222" font-size="8.2" fill="#c1121f">0x</text>
+<line x1="54" y1="207.6" x2="326" y2="207.6" stroke="#94a3b8" stroke-dasharray="4,3" stroke-width="1"/>
+<polyline points="54.0,111.5 81.2,111.5 108.4,111.5 135.6,111.5 162.8,111.5 190.0,89.7 217.2,89.7 244.4,89.7 271.6,89.7 298.8,90.6 326.0,166.1" fill="none" stroke="#1d3557" stroke-width="2.4"/>
+<polyline points="54.0,220.3 81.2,219.3 108.4,217.8 135.6,215.3 162.8,211.4 190.0,205.2 217.2,195.4 244.4,179.9 271.6,155.2 298.8,116.1 326.0,54.2" fill="none" stroke="#c1121f" stroke-width="2.0" stroke-dasharray="5,3"/>
+<text x="230.8" y="57" text-anchor="middle" font-size="8.8" font-weight="bold" fill="#0369a1">Optimal Window (81.43%)</text>
+<text x="302" y="180" text-anchor="end" font-size="8.5" fill="#1d3557">Bo=1.96 roll-off</text>
+<text x="60" y="76" font-size="9" fill="#1d3557">― Purity (%)</text>
+<text x="60" y="89" font-size="9" fill="#c1121f">-- F_rad / F_g</text>
+<text x="190.0" y="265" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#0f172a">(a) Sound Pressure Level SPL (dB, 40 kHz)</text>
+<!-- Panel B -->
+<line x1="412.0" y1="44" x2="412.0" y2="222" stroke="#f1f5f9"/><text x="412.0" y="236" text-anchor="middle" font-size="9.5" fill="#475569">0</text><line x1="482.5" y1="44" x2="482.5" y2="222" stroke="#f1f5f9"/><text x="482.5" y="236" text-anchor="middle" font-size="9.5" fill="#475569">30</text><line x1="553.0" y1="44" x2="553.0" y2="222" stroke="#f1f5f9"/><text x="553.0" y="236" text-anchor="middle" font-size="9.5" fill="#475569">60</text><line x1="623.5" y1="44" x2="623.5" y2="222" stroke="#f1f5f9"/><text x="623.5" y="236" text-anchor="middle" font-size="9.5" fill="#475569">90</text><line x1="694.0" y1="44" x2="694.0" y2="222" stroke="#f1f5f9"/><text x="694.0" y="236" text-anchor="middle" font-size="9.5" fill="#475569">120</text><line x1="412" y1="222.0" x2="694" y2="222.0" stroke="#f1f5f9"/><text x="406" y="225.0" text-anchor="end" font-size="9.5" fill="#475569">0%</text><line x1="412" y1="177.5" x2="694" y2="177.5" stroke="#f1f5f9"/><text x="406" y="180.5" text-anchor="end" font-size="9.5" fill="#475569">25%</text><line x1="412" y1="133.0" x2="694" y2="133.0" stroke="#f1f5f9"/><text x="406" y="136.0" text-anchor="end" font-size="9.5" fill="#475569">50%</text><line x1="412" y1="88.5" x2="694" y2="88.5" stroke="#f1f5f9"/><text x="406" y="91.5" text-anchor="end" font-size="9.5" fill="#475569">75%</text><line x1="412" y1="44.0" x2="694" y2="44.0" stroke="#f1f5f9"/><text x="406" y="47.0" text-anchor="end" font-size="9.5" fill="#475569">100%</text>
+<line x1="412" y1="222" x2="694" y2="222" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="412" y1="44" x2="412" y2="222" stroke="#0f172a" stroke-width="1.2"/>
+<polyline points="412.0,222.0 423.8,191.2 435.5,166.7 447.2,147.3 459.0,131.8 470.8,119.5 482.5,109.8 494.2,102.0 506.0,95.9 517.8,91.0 529.5,87.1 541.2,84.0 553.0,81.6 564.8,79.6 576.5,78.1 588.2,76.8 600.0,75.8 611.8,75.1 623.5,74.4 635.2,74.0 647.0,73.6 658.8,73.2 670.5,73.0 682.2,72.8 694.0,72.7" fill="none" stroke="#0a9396" stroke-width="2.5"/>
+<polyline points="412.0,222.0 423.8,214.6 435.5,207.8 447.2,201.6 459.0,195.9 470.8,190.7 482.5,186.0 494.2,181.6 506.0,177.7 517.8,174.0 529.5,170.7 541.2,167.6 553.0,164.9 564.8,162.3 576.5,160.0 588.2,157.8 600.0,155.9 611.8,154.1 623.5,152.5 635.2,151.0 647.0,149.6 658.8,148.3 670.5,147.2 682.2,146.1 694.0,145.2" fill="none" stroke="#ca6702" stroke-width="2.2" stroke-dasharray="5,3"/>
+<rect x="534" y="174" width="154" height="40" fill="#ffffff" stroke="#cbd5e1" rx="3"/>
+<line x1="541" y1="188" x2="561" y2="188" stroke="#0a9396" stroke-width="2.4"/>
+<text x="567" y="191" font-size="9" fill="#0f172a">Levitated (83.9% @ 120m)</text>
+<line x1="541" y1="203" x2="561" y2="203" stroke="#ca6702" stroke-width="2.2" stroke-dasharray="4,2"/>
+<text x="567" y="206" font-size="9" fill="#0f172a">Vial Control (43.2%)</text>
+<text x="553.0" y="265" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#0f172a">(b) Dissolution Time (min, USP Type II)</text>
+</svg>

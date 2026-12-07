@@ -1,0 +1,203 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!65!black
+}
+
+\title{\textbf{Zero-Backend Deterministic Scientific Simulation Workbenches:\\
+Mathematical Formulation and Client-Side Benchmarks Across Acoustic Levitation, Neuromorphic Mycelial Networks, and Orbital Battery Twins}}
+
+\author{
+  Subrat Sahu\\
+  \small Independent AI \& Scientific Software Architect (\texttt{@subratsahu3})\\
+  \small Fakir Mohan University / Balasore, Odisha, India\\
+  \small \texttt{subratsahu195@gmail.com} \quad|\quad \url{https://subratsahu3.github.io}
+}
+
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Interactive browser-based scientific instrumentation often offloads numerical integration and sensitivity sweeps to remote compute servers, introducing network latency, cold-start costs, and availability failures. In this paper, we present an architecture and quantitative empirical evaluation for a suite of nine deterministic, purely client-side scientific simulation workbenches compiled to static ES modules (240.4--245.9~KB JavaScript, 9.0~KB CSS) and validated with 23 automated unit tests. We detail exact physical-mathematical formulations for three flagship modules: (1) containerless acoustic levitation pharmaceutical crystallization coupling Gor'kov acoustic radiation pressure with Classical Nucleation Theory and USP Type~II dissolution, (2) a 18-node FitzHugh--Nagumo-inspired bioelectrical fungal mycelium network executing sub-microwatt analog logic gates, and (3) a spacecraft-to-terrestrial battery degradation digital twin transferring long-duration orbital telemetry into non-linear knee-point capacity fade trajectories. Executed natively across Node~v24.22.3 ($n=100$ iterations), seven of nine forward models evaluate in under 0.5~ms mean wall time and all nine complete well within a 16.67~ms (60~Hz) interactive render budget (worst-case 10.72~ms mean / 13.97~ms $p_{95}$ for topological swarm logistics). Parametric sweeps quantify clear physical trade-off regimes—including a 158--164~dB optimal acoustic window achieving 57.23--57.36\% crystallization defect reduction before Bond-number flattening degrades purity above 166~dB, and early detection of NMC lithium-plating knee divergence at Year~10 missed by naive linear extrapolation.
+\end{abstract}
+
+\section{Introduction}
+Reproducible computational science increasingly demands zero-install, responsive exploratory interfaces where researchers and engineers can perturb governing physical parameters and inspect phase transitions in real time \cite{sahu2026speclab}. Traditional cloud notebooks and REST-backed simulation portals incur round-trip network latency ($>50$--$300$~ms), server hosting overhead, and link rot once API backends are decommissioned.
+
+By restricting forward solvers to self-contained, bounded TypeScript state integrators compiled with Vite + React~19, an entire multi-domain scientific testbed can run deterministically inside standard client browsers or CI test runners at 60~Hz frame rates without backend infrastructure \cite{sahu2026frontier}. Every simulation workbench pairs:
+\begin{enumerate}
+  \item A pure-TypeScript mathematical model enforcing domain clamping and seeded PRNG reproducibility (\texttt{mulberry32});
+  \item Automated conservation, monotonicity, and schema invariants verified under Vitest;
+  \item Interactive parameter sliders, vector SVG plots (\texttt{ScientificPlot.tsx}), and deterministic CSV export for downstream analysis.
+\end{enumerate}
+
+The remainder of this paper catalogs the nine-module benchmark suite (Section~II), formalizes the three flagship physical models (Sections~III--V), reports execution performance and cross-domain sweep results (Section~VI), and summarizes modeling boundaries and reproducibility artifacts (Sections~VII--VIII).
+
+\section{System Architecture \& Benchmark Suite}
+Table~\ref{tab:bench} summarizes all nine implemented TypeScript workbenches spanning pharmaceutical crystallization, biocomputing, orbital energy storage, ecological genetics, environmental forensics, self-healing biomaterials, collective disaster routing, geophysical monitoring, and urban microclimate ecology. Eight modules alongside a soft-robotics peer module (\texttt{octopus-distributed-soft-robotics}) are deployed as static single-page bundles on GitHub Pages (\texttt{HTTP 200}), while the nine local physics engines pass 23/23 automated unit tests under Vitest~3.0.8.
+
+\begin{table*}[t]
+\centering
+\caption{Nine-Workbench Client-Side Verification, Production Bundle Size, CSV Footprint, and Mean / $p_{95}$ Execution Latency ($n=100$ iterations after 10 warmup passes, Node v24.22.3)}
+\label{tab:bench}
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+\textbf{Workbench Module} & \textbf{Tests} & \textbf{JS / CSS (KB)} & \textbf{CSV (B)} & \textbf{Samples} & \textbf{Mean (ms)} & \textbf{$p_{95}$ (ms)} \\
+\midrule
+E-Waste Isotope Forensics & 3/3 & 242.0 / 9.0 & --- & 6 hubs & 0.0088 & 0.0114 \\
+Extremophile Concrete Healing & 2/2 & 240.4 / 9.0 & 1,023 & 43 days & 0.0121 & 0.0171 \\
+Satellite Battery Aging Twin & 2/2 & 240.6 / 9.0 & 604 & 19 yrs & 0.0163 & 0.0583 \\
+Coral Cryobank Gene Flow & 3/3 & 240.6 / 9.0 & 1,923 & 31 gens & 0.0220 & 0.0332 \\
+Acoustic Levitation Crystallizer & 3/3 & 243.1 / 9.0 & 1,037 & 46 min & 0.0423 & 0.0891 \\
+Urban Microclimate Refugia & 2/2 & 240.8 / 9.0 & 8,362 & 192 cells & 0.0498 & 0.1769 \\
+Seismic Extraction Detector & 3/3 & 241.0 / 9.0 & 9,247 & 400 pts & 0.4843 & 1.0373 \\
+Fungal Bio-Compute Networks & 3/3 & 245.9 / 9.0 & 13,527 & 481 steps & 3.8167 & 5.6142 \\
+Murmuration Disaster Logistics & 2/2 & 241.7 / 9.0 & 3,057 & 141 steps & 10.7199 & 13.9667 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Flagship Model I: Containerless Acoustic Levitation Crystallization}
+Containerless pharmaceutical drying in standing ultrasonic waves suppresses heterogeneous wall nucleation and increases access to high-solubility metastable polymorphs. Following Gor'kov acoustic radiation theory \cite{gorkov1962forces}, for air speed $c_{\text{air}} = 331.3 + 0.606\,T$ ($^{\circ}\text{C}$), air density $\rho_{\text{air}} = 1.292 \cdot 273.15/(273.15 + T)$, wavenumber $k = 2\pi f / c_{\text{air}}$, and pressure amplitude $p_0 = \sqrt{2}\cdot 20\times 10^{-6}\cdot 10^{\text{SPL}/20}$, the peak axial restoring radiation force on a spherical droplet of radius $R$ is:
+\begin{equation}
+  F_{\text{rad,max}} = \frac{5\pi R^3 k\,p_0^2}{6\,\rho_{\text{air}}\,c_{\text{air}}^2}, \qquad
+  \Gamma_{\text{lev}} = \frac{F_{\text{rad,max}}}{\frac{4}{3}\pi R^3 \rho_d g}
+\end{equation}
+with stable levitation requiring $\Gamma_{\text{lev}} \ge 1.05$. Excessive acoustic energy density $E_{\text{ac}} = p_0^2 / (4\rho_{\text{air}}c_{\text{air}}^2)$ flattens the levitated droplet as quantified by the acoustic Bond number $\text{Bo} = (E_{\text{ac}} R)/\gamma_d$ and aspect ratio $\alpha = \min(2.8, 1 + 0.65\,\text{Bo})$, penalizing polymorph uniformity when $\alpha > 1.8$.
+
+Classical Nucleation Theory relates container-wall heterogeneous contact angle $\theta$ via the wetting factor:
+\begin{equation}
+  \phi_{\text{het}}(\theta) = \frac{1}{4}\,(2 + \cos\theta)(1 - \cos\theta)^2
+\end{equation}
+Under evaporative volume contraction $\exp(-k_{\text{evap}} \cdot 0.45\,t)$ driving supersaturation $S(t) \in [1.0, 11.5]$, homogeneous containerless crystallization preserves target polymorph purity across Acetaminophen, Carbamazepine, Indomethacin, and Ritonavir and drives faster first-order USP Type~II dissolution trajectories.
+
+\section{Flagship Model II: Neuromorphic Mycelial Bio-Compute Networks}
+Saprotrophic fungi exhibit slow extracellular action potentials capable of sensing soil nutrients, toxins, and mechanical strain while operating at nanowatt metabolic power \cite{adamatzky2018towards}. Our workbench instantiates an 18-node stochastic spatial graph ($3\times 6$ jittered lattice via deterministic seeded \texttt{mulberry32} PRNG, proximity coupling edges for $d_{ij} < 0.28$) modeling localized membrane excitability with coupled discrete FitzHugh--Nagumo-like dynamics ($\Delta t = 0.5$~s) \cite{fitzhugh1961impulses,nagumo1962active}:
+\begin{align}
+  v_i^{n+1} &= v_i^n + \Big[0.8\sin(\omega_i t) + \kappa\!\sum_{j\in\mathcal{N}(i)}(v_j^n - v_i^n) \nonumber \\
+  &\qquad\quad - 0.35 w_i^n + 0.15(\mathcal{D}_i - 0.5)\Big]\Delta t, \\
+  w_i^{n+1} &= w_i^n + 0.18\,(v_i^n - 0.7 w_i^n)\,\Delta t
+\end{align}
+where $\kappa = 0.06$, $\mathcal{D}_i$ integrates spatial Gaussian kernels ($e^{-d^2/0.05}$) from nutrients, strain fractures, and toxin inhibition modulated by a bell-curve moisture optimum around species-specific hydration. Action potential spikes trigger whenever $v_i > 0.88$ outside the refractory window $\tau_{\text{ref}}$, computing zone-averaged analog logic gates (\texttt{ANALOG\_AND}, \texttt{ANALOG\_OR}, \texttt{DAMAGE\_INHIBIT}, \texttt{CHEMOTACTIC\_WTA}) and Kuramoto-like inter-hemisphere phase coherence $R_{\text{coh}} = \frac{1}{N_t}\big|\sum_n e^{i\phi_n}\big|$.
+
+\section{Flagship Model III: Spacecraft-to-Grid Battery Aging Twin}
+High-rate commercial grid batteries exhibit late-life non-linear capacity ``knee-points'' caused by lithium plating and electrolyte dry-out that simple linear datasheet extrapolations miss \cite{severson2019data}. To predict multi-decade behavior using long-duration aerospace datasets (ISS LEO 24~yr, GOES GEO 19~yr, GPS MEO 16~yr, Hubble/RFC 31~yr), the digital twin maps thermal Arrhenius acceleration and orbital cycling transfer factors $\tau_{\text{dom}}$ into terrestrial State-of-Health ($\text{SoH}\%$) trajectories across LFP, NMC, and $\text{H}_2$-RFC hybrid systems:
+\begin{align}
+  A(T) &= \exp\!\left[3800\left(\frac{1}{298.15} - \frac{1}{273.15 + T}\right)\right] \\
+  \Delta Q_{\text{grid}}(y) &= 1.85\,f_c\,A(T)\sqrt{y} + \tau_{\text{dom}}\,\dot{q}_{\text{space}}\,f_c\,\left(\frac{\text{DoD}}{0.8}\right)^{1.35} C_{\text{rel}}\,y \nonumber \\
+  &\quad + \mathbb{I}(y > y_k)\,0.42\,f_c\,(y - y_k)^{1.85}
+\end{align}
+where $y_k = 11.5 / (f_c \max(0.7, 0.9\,A(T)))$ locates the non-linear knee onset and chemistry factors are $f_c \in \{0.78_{\text{LFP}}, 1.18_{\text{NMC}}, 0.64_{\text{H}_2\text{-RFC}}\}$. Internal cell resistance $R_{\text{int}}(y)$ rises quadratically with cumulative capacity loss $100 - \text{SoH}(y)$.
+
+\section{Empirical Results \& Cross-Domain Discussion}
+\subsection{Real-Time Interactive Performance}
+Fig.~\ref{fig1} (embedded directly from SVG benchmarks) demonstrates that all nine simulation engines finish full forward integrations and export serialization cleanly below the 16.67~ms threshold needed for fluid 60~Hz client interaction. Even the heaviest solver—the $k=7$ topological murmuration swarm inspired by Reynolds \cite{reynolds1987flocks} and Ballerini \cite{ballerini2008interaction}—completes in 10.72~ms mean (13.97~ms $p_{95}$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_architecture_latency.svg}
+\caption{Client-side execution wall time ($n=100$ iterations, Node~v24) relative to the 16.67~ms interactive 60~Hz frame ceiling.}
+\label{fig1}
+\end{figure}
+
+\subsection{Acoustic Stability vs.\ Bond-Number Flattening}
+Table~\ref{tab:lev} and Fig.~\ref{fig2} reveal a well-defined acoustic operating sweet spot for 40~kHz single-axis levitators ($R=1.15$~mm, $T=25^\circ$C). Below 158~dB, restoring force fails the $\Gamma_{\text{lev}} \ge 1.05$ threshold (falling from $0.773$ at 156~dB down to $0.123$ at 148~dB). Between 158~dB and 164~dB, target purity locks at 81.43\% with zero excessive oblate deformation ($\text{Bo} \le 0.782$). Pushing amplitude further to 168~dB produces over-driving ($\Gamma_{\text{lev}} = 12.254$), spiking the Bond number to $\text{Bo}=1.964$ (aspect ratio $2.277 > 1.8$) and degrading purity to 77.14\%. Across all four active pharmaceutical ingredients, containerless crystallization yields 57.23--57.36\% relative defect reduction over glass-vial seeding and +17\% to +43\% projected bioavailability uplift.
+
+\begin{table}[t]
+\centering
+\caption{Containerless Acoustic Levitation Performance at Default Conditions ($40\text{ kHz}, 161\text{ dB}, R=1.15\text{ mm}$)}
+\label{tab:lev}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Compound} & $\Gamma_{\text{lev}}$ & \textbf{Lev/Vial (\%)} & \textbf{Defect Red.} & \textbf{Bio. Gain} \\
+\midrule
+Acetaminophen & 2.600 & 81.43 / 56.45 & 57.36\% & +17\% \\
+Carbamazepine & 2.445 & 81.43 / 56.55 & 57.26\% & +33\% \\
+Indomethacin  & 2.501 & 81.43 / 56.50 & 57.30\% & +34\% \\
+Ritonavir     & 2.642 & 81.43 / 56.58 & 57.23\% & +43\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_levitation_sweep.svg}
+\caption{SPL parametric sweep exhibiting drop-out below 158~dB and Bond flattening above 166~dB (a), and Carbamazepine dissolution uplift (b).}
+\label{fig2}
+\end{figure}
+
+\subsection{Mycelial Phase Coherence \& Sub-Microwatt Gating}
+Across 240~s runs at 68\% moisture ($\Delta t=0.5$~s), species dynamics diverge sharply (Table~\ref{tab:fungi}, Fig.~\ref{fig3}): \textit{Pleurotus ostreatus} achieves the highest confluent \texttt{ANALOG\_AND} gate output (0.5566, 0.12685~Hz) over 25 edges at 332.28~nW, whereas \textit{Schizophyllum commune} reaches maximal phase coherence (0.6086, 406.75~nW) and \textit{Ganoderma lucidum} runs at the lowest power (224.17~nW) with slower 0.06227~Hz pacing. Under \texttt{DAMAGE\_INHIBIT}, increasing normalized substrate strain from $0.0$ to $0.9$ attenuates gate output monotonically from $0.780$ (\texttt{NOMINAL}) to $0.183$ (\texttt{FRACTURE\_ALERT}).
+
+\begin{table}[t]
+\centering
+\caption{Species-Level Bioelectrical Dynamics ($t=240$~s, \texttt{ANALOG\_AND}, Moisture 68\%)}
+\label{tab:fungi}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Species} & \textbf{Rate (Hz)} & \textbf{Coherence} & \textbf{Gate} & \textbf{Power (nW)} \\
+\midrule
+\textit{P. ostreatus} & 0.1269 & 0.4776 & 0.5566 & 332.28 \\
+\textit{G. lucidum}   & 0.0623 & 0.1274 & 0.4694 & 224.17 \\
+\textit{S. commune}   & 0.0836 & 0.6086 & 0.5253 & 406.75 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig3_fungal_dynamics.svg}
+\caption{\textit{P. ostreatus} coupled potential traces (a) and monotonic \texttt{DAMAGE\_INHIBIT} fault shutdown above strain $0.6$ (b).}
+\label{fig3}
+\end{figure}
+
+\subsection{Early Orbital Knee Detection in Stationary Grids}
+Evaluation across all 12 spacecraft-archive $\times$ grid-chemistry pairs over 20 years (Table~\ref{tab:bat}, Fig.~\ref{fig4}) reveals stark divergence from naive linear capacity fades. For ISS LEO transfer into NMC-BESS ($28^\circ$C, 80\% DoD), naive extrapolation predicts 65.78\% SoH at Year~20, whereas the domain-transferred twin identifies an inflection knee at Year~10, crossing 80\% End-of-Life at Year~9 and hitting the 30.00\% end-of-model floor (6.594~m$\Omega$) by Year~20. Transferring 31-year Hubble/RFC heritage provides up to 57.45\% projected horizon-RMSE reduction.
+
+\begin{table}[t]
+\centering
+\caption{20-Year Spacecraft-to-Grid Digital Twin Projections ($1.4$ cycles/day, $80\%$ DoD, $28^\circ$C)}
+\label{tab:bat}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Archive} & \textbf{Chem.} & \textbf{Knee} & \textbf{EOL80} & \textbf{SoH$_{20}$} & \textbf{Naive$_{20}$} \\
+\midrule
+ISS LEO   & LFP     & Yr 15 & Yr 14 & 64.83\% & 77.38\% \\
+ISS LEO   & NMC     & Yr 10 & Yr 9  & 30.00\% & 65.78\% \\
+ISS LEO   & H$_2$-RFC & Yr 18 & Yr 18 & 76.22\% & 81.44\% \\
+GOES GEO  & LFP     & Yr 15 & Yr 18 & 73.71\% & 77.38\% \\
+GOES GEO  & H$_2$-RFC & Yr 18 & $>20$ & 83.50\% & 81.44\% \\
+GPS MEO   & NMC     & Yr 10 & Yr 10 & 30.00\% & 65.78\% \\
+Hubble    & H$_2$-RFC & Yr 18 & $>20$ & 82.25\% & 81.44\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig4_battery_knee.svg}
+\caption{ISS LEO heritage transfer into terrestrial LFP, NMC, and H$_2$-RFC systems highlighting early Year~10/15 knee divergence.}
+\label{fig4}
+\end{figure}
+
+\section{Limitations \& Modeling Scope}
+The workbenches prioritize interactive real-time solvability over high-dimensional finite-element CFD or full pseudo-2D electrochemical Newman PDEs. Empirical validation inside each TypeScript model currently verifies internal physical monotonicity, conservation bounds, and CSV serialization invariants rather than experimental wet-lab fitting against raw spectrometer or EIS datasets. Coupling browser-side WebGPU PDE kernels and experimental dataset ingestion via \texttt{SpecLab} \cite{sahu2026speclab} remains active future work.
+
+\section{Reproducibility & Availability}
+All LaTeX sources (\texttt{paper.tex}, \texttt{references.bib}), vector figures, Node benchmark scripts (\texttt{run\_benchmarks.mjs}), compiled manuscript PDF, and links to live GitHub Pages deployments are openly available at \url{https://github.com/subratsahu3/frontier-science-paper} and \url{https://subratsahu3.github.io/}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
