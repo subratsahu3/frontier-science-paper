@@ -1,0 +1,19 @@
+name: Validate Paper Artifacts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-artifacts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate vector SVG XML and required manuscript sources
+        run: |
+          python -c "import xml.etree.ElementTree as ET, pathlib; svgs = list(pathlib.Path('figures').glob('*.svg')); assert len(svgs) >= 4; [ET.parse(s) for s in svgs]; assert pathlib.Path('Frontier_Science_Workbenches_2026.pdf').stat().st_size > 100000; assert pathlib.Path('paper.tex').exists() and pathlib.Path('references.bib').exists(); print(f'Verified {len(svgs)} SVGs and PDF/LaTeX artifacts')"
