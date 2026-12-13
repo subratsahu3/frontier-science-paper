@@ -2,6 +2,8 @@
 
 [![PDF Preprint](https://img.shields.io/badge/PDF-Read_Preprint_2026-c1121f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://subratsahu3.github.io/papers/Frontier_Science_Workbenches_2026.pdf)
 [![LaTeX Source](https://img.shields.io/badge/LaTeX-paper.tex-0a9396?style=for-the-badge&logo=latex&logoColor=white)](./paper.tex)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.25093272-0284c7?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25093272)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--4409--1389-A6CE39?style=for-the-badge&logo=orcid&logoColor=111111)](https://orcid.org/0009-0003-4409-1389)
 [![Portfolio](https://img.shields.io/badge/Portfolio-subratsahu3.github.io-1d3557?style=for-the-badge&logo=githubpages&logoColor=white)](https://subratsahu3.github.io/#publications)
 
 > **Zero-Backend Deterministic Scientific Simulation Workbenches: Mathematical Formulation and Client-Side Benchmarks Across Acoustic Levitation, Neuromorphic Mycelial Networks, and Orbital Battery Twins**
@@ -35,6 +37,7 @@ We present the architecture and empirical client-side evaluation of **nine deter
   title   = {Zero-Backend Deterministic Scientific Simulation Workbenches: Mathematical Formulation and Client-Side Benchmarks Across Acoustic Levitation, Neuromorphic Mycelial Networks, and Orbital Battery Twins},
   author  = {Sahu, Subrat},
   year    = {2026},
-  url     = {https://subratsahu3.github.io/papers/Frontier_Science_Workbenches_2026.pdf}
+  doi     = {10.5281/zenodo.25093272},
+  url     = {https://doi.org/10.5281/zenodo.25093272}
 }
 ```
